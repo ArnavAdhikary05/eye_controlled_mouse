@@ -19,7 +19,7 @@ Arnab Adhikary
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   https://github.com/ArnavAdhikary05/eye_controlled_mouse
    cd eye_controlled_mouse
    ```
 2. Install the required packages:
